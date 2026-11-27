@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfVector xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Vector>
+    <LineColor>Червоний</LineColor>
+    <X>3</X>
+    <Y>4</Y>
+  </Vector>
+  <Vector>
+    <LineColor>Синій</LineColor>
+    <X>6</X>
+    <Y>8</Y>
+  </Vector>
+  <Vector>
+    <LineColor>Зелений</LineColor>
+    <X>5</X>
+    <Y>12</Y>
+  </Vector>
+</ArrayOfVector>

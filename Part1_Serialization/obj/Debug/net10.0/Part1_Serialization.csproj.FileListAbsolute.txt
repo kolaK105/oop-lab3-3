@@ -1,0 +1,14 @@
+D:\Project\Lab3 c#\Lab33_Variant7\Part1_Serialization\bin\Debug\net10.0\Part1_Serialization.exe
+D:\Project\Lab3 c#\Lab33_Variant7\Part1_Serialization\bin\Debug\net10.0\Part1_Serialization.deps.json
+D:\Project\Lab3 c#\Lab33_Variant7\Part1_Serialization\bin\Debug\net10.0\Part1_Serialization.runtimeconfig.json
+D:\Project\Lab3 c#\Lab33_Variant7\Part1_Serialization\bin\Debug\net10.0\Part1_Serialization.dll
+D:\Project\Lab3 c#\Lab33_Variant7\Part1_Serialization\bin\Debug\net10.0\Part1_Serialization.pdb
+D:\Project\Lab3 c#\Lab33_Variant7\Part1_Serialization\obj\Debug\net10.0\Part1_Serialization.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\Lab3 c#\Lab33_Variant7\Part1_Serialization\obj\Debug\net10.0\Part1_Serialization.AssemblyInfoInputs.cache
+D:\Project\Lab3 c#\Lab33_Variant7\Part1_Serialization\obj\Debug\net10.0\Part1_Serialization.AssemblyInfo.cs
+D:\Project\Lab3 c#\Lab33_Variant7\Part1_Serialization\obj\Debug\net10.0\Part1_Serialization.csproj.CoreCompileInputs.cache
+D:\Project\Lab3 c#\Lab33_Variant7\Part1_Serialization\obj\Debug\net10.0\Part1_Serialization.dll
+D:\Project\Lab3 c#\Lab33_Variant7\Part1_Serialization\obj\Debug\net10.0\refint\Part1_Serialization.dll
+D:\Project\Lab3 c#\Lab33_Variant7\Part1_Serialization\obj\Debug\net10.0\Part1_Serialization.pdb
+D:\Project\Lab3 c#\Lab33_Variant7\Part1_Serialization\obj\Debug\net10.0\Part1_Serialization.genruntimeconfig.cache
+D:\Project\Lab3 c#\Lab33_Variant7\Part1_Serialization\obj\Debug\net10.0\ref\Part1_Serialization.dll

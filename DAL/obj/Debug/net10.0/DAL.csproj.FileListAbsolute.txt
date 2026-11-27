@@ -1,0 +1,11 @@
+D:\Project\Lab3 c#\Lab33_Variant7\DAL\bin\Debug\net10.0\DAL.deps.json
+D:\Project\Lab3 c#\Lab33_Variant7\DAL\bin\Debug\net10.0\DAL.dll
+D:\Project\Lab3 c#\Lab33_Variant7\DAL\bin\Debug\net10.0\DAL.pdb
+D:\Project\Lab3 c#\Lab33_Variant7\DAL\obj\Debug\net10.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\Lab3 c#\Lab33_Variant7\DAL\obj\Debug\net10.0\DAL.AssemblyInfoInputs.cache
+D:\Project\Lab3 c#\Lab33_Variant7\DAL\obj\Debug\net10.0\DAL.AssemblyInfo.cs
+D:\Project\Lab3 c#\Lab33_Variant7\DAL\obj\Debug\net10.0\DAL.csproj.CoreCompileInputs.cache
+D:\Project\Lab3 c#\Lab33_Variant7\DAL\obj\Debug\net10.0\DAL.dll
+D:\Project\Lab3 c#\Lab33_Variant7\DAL\obj\Debug\net10.0\refint\DAL.dll
+D:\Project\Lab3 c#\Lab33_Variant7\DAL\obj\Debug\net10.0\DAL.pdb
+D:\Project\Lab3 c#\Lab33_Variant7\DAL\obj\Debug\net10.0\ref\DAL.dll
